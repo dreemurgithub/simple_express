@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import productsData from './products.json';
+import productsData from 'mock/products.json';
 
 // Define interface for product structure
 interface Sale {
